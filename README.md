@@ -88,6 +88,8 @@ Gate 30 line 2 (direct) and 30.1 (retrograde) had the wrong longitude — now fi
 
 Moon followers i have created moon_schedule.ics that can be loaded  with iCal or Google calendar and create your own allerts etc :)
 
+If you are looking for Pluto, Neptune , Uranus 1781 to 2000  follow this link https://github.com/tutucea/human-design-transit-archive  as i moved them there to have a place of their own.
+
 Buy me a beer [via PayPal](https://paypal.me/EJohnson275)
 
 
